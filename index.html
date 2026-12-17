@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portafolio académico de Brayan Florentino Sánchez Ríos, estudiante de Ingeniería de Sistemas.">
+  <title>Brayan Sánchez | Systems Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grid-overlay" aria-hidden="true"></div>
+  <div class="glow glow-one" aria-hidden="true"></div>
+  <div class="glow glow-two" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#inicio"><span class="brand-mark">B<span>.</span></span><span>BRAYAN<span class="brand-muted">_DEV</span></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav id="navMenu">
+      <a href="#inicio" class="nav-link active">Inicio</a>
+      <a href="#perfil" class="nav-link">Perfil</a>
+      <a href="#habilidades" class="nav-link">Habilidades</a>
+      <a href="#proyectos" class="nav-link">Proyectos</a>
+      <a href="#contacto" class="nav-link nav-cta">Contacto <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="inicio">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="status-dot"></span> PORTAFOLIO ACADÉMICO / 2026</div>
+        <p class="hero-kicker">HOLA, SOY</p>
+        <h1>Brayan Florentino<br><span class="gradient-text">Sánchez Ríos.</span></h1>
+        <h2>Estudiante de <span>Ingeniería de Sistemas</span></h2>
+        <p class="hero-description">Explorando la tecnología, el desarrollo de software y las soluciones digitales. Construyendo conocimientos para transformar ideas en experiencias útiles.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#proyectos">Explorar proyectos <span>↗</span></a>
+          <a class="button button-ghost" href="#contacto">Conectemos</a>
+        </div>
+        <div class="hero-meta"><span>01 / PRESENTACIÓN</span><span class="meta-line"></span><span>I CICLO · UNIVERSIDAD AUTÓNOMA DEL PERÚ</span></div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="profile-frame">
+          <div class="frame-corner corner-tl"></div><div class="frame-corner corner-br"></div>
+          <div class="profile-placeholder" id="profilePlaceholder">
+            <div class="avatar-symbol">BS<span>_</span></div>
+            <p>IMAGEN DE PERFIL</p>
+            <small>Reemplaza este espacio con tu fotografía</small>
+          </div>
+          <img id="profilePhoto" src="assets/foto-perfil.jpg" alt="Fotografía de Brayan Florentino Sánchez Ríos" hidden>
+          <div class="scan-line"></div>
+        </div>
+        <div class="floating-tag tag-top"><span class="tag-icon">⌘</span> SYSTEMS ENGINEERING</div>
+        <div class="floating-tag tag-bottom"><span class="pulse"></span> AVAILABLE TO LEARN</div>
+        <div class="coordinate">12° 10' S<br>76° 58' W</div>
+      </div>
+      <a class="scroll-cue" href="#perfil"><span></span> SCROLL TO DISCOVER</a>
+    </section>
+
+    <section class="section content-section" id="perfil">
+      <div class="section-heading reveal"><span class="section-index">01 — SOBRE MÍ</span><span class="heading-line"></span><span class="section-code">PROFILE.DAT</span></div>
+      <div class="profile-grid">
+        <div class="section-title reveal"><p class="mini-label">QUIÉN SOY</p><h2>Curiosidad que<br><span class="gradient-text">construye futuro.</span></h2></div>
+        <div class="profile-text reveal"><p>Soy estudiante de primer ciclo de Ingeniería de Sistemas, interesado en comprender cómo funciona la tecnología y cómo puede utilizarse para resolver problemas reales.</p><p>Me motiva aprender continuamente, desarrollar mi pensamiento lógico y fortalecer mis habilidades en programación, análisis y trabajo colaborativo.</p>
+          <div class="data-strip"><div><small>FORMACIÓN</small><strong>Ingeniería de Sistemas</strong></div><div><small>CICLO</small><strong>I · Primero</strong></div><div><small>ENFOQUE</small><strong>Aprendizaje continuo</strong></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section content-section" id="habilidades">
+      <div class="section-heading reveal"><span class="section-index">02 — CAPACIDADES</span><span class="heading-line"></span><span class="section-code">SKILLS.SYS</span></div>
+      <div class="skills-intro reveal"><h2>Herramientas para<br><span class="gradient-text">seguir evolucionando.</span></h2><p>Habilidades en desarrollo durante mi formación académica.</p></div>
+      <div class="skills-grid">
+        <article class="skill-card reveal"><span class="skill-number">01</span><div class="skill-icon">⌨</div><h3>Programación</h3><p>Lógica computacional y fundamentos de programación.</p><div class="skill-track"><span style="width:42%"></span></div><small>EN FORMACIÓN</small></article>
+        <article class="skill-card reveal"><span class="skill-number">02</span><div class="skill-icon">◇</div><h3>Desarrollo web</h3><p>Estructura y presentación de páginas con HTML y CSS.</p><div class="skill-track"><span style="width:38%"></span></div><small>EN FORMACIÓN</small></article>
+        <article class="skill-card reveal"><span class="skill-number">03</span><div class="skill-icon">⌘</div><h3>Herramientas digitales</h3><p>Uso de aplicaciones para el estudio y la productividad.</p><div class="skill-track"><span style="width:55%"></span></div><small>EN DESARROLLO</small></article>
+        <article class="skill-card reveal"><span class="skill-number">04</span><div class="skill-icon">◎</div><h3>Trabajo en equipo</h3><p>Comunicación, colaboración y disposición para aprender.</p><div class="skill-track"><span style="width:65%"></span></div><small>EN DESARROLLO</small></article>
+      </div>
+      <p class="note">* Los indicadores son referenciales y pueden actualizarse según la experiencia adquirida.</p>
+    </section>
+
+    <section class="section content-section" id="proyectos">
+      <div class="section-heading reveal"><span class="section-index">03 — TRABAJOS</span><span class="heading-line"></span><span class="section-code">PROJECTS.LOG</span></div>
+      <div class="projects-header reveal"><h2>Ideas en proceso.<br><span class="gradient-text">Resultados por venir.</span></h2><p>Espacio para presentar actividades y proyectos desarrollados durante la carrera.</p></div>
+      <div class="project-list">
+        <article class="project-card reveal"><div class="project-art art-one"><span>01</span><div class="art-circles"></div><b>WEB<br>FOUNDATION</b></div><div class="project-info"><span class="project-type">DESARROLLO WEB · ACADÉMICO</span><h3>Mi primer portafolio</h3><p>Diseño de una página personal para organizar información académica y mostrar habilidades.</p><div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div><span class="project-arrow">↗</span></article>
+        <article class="project-card reveal"><div class="project-art art-two"><span>02</span><div class="art-circles"></div><b>LOGIC<br>LAB</b></div><div class="project-info"><span class="project-type">FUNDAMENTOS · PRÁCTICA</span><h3>Ejercicios de lógica</h3><p>Prácticas iniciales orientadas al razonamiento lógico y la resolución de problemas.</p><div class="chips"><span>Algoritmos</span><span>Lógica</span></div></div><span class="project-arrow">↗</span></article>
+      </div>
+      <p class="note">Los proyectos mostrados son ejemplos iniciales. Sustitúyelos por trabajos que Brayan haya realizado realmente.</p>
+    </section>
+
+    <section class="section contact-section" id="contacto">
+      <div class="section-heading reveal"><span class="section-index">04 — CONTACTO</span><span class="heading-line"></span><span class="section-code">CONNECT.EXE</span></div>
+      <div class="contact-panel reveal"><div><p class="mini-label">¿TIENES UNA IDEA?</p><h2>Hagamos que<br><span class="gradient-text">algo suceda.</span></h2><p class="contact-copy">Estoy abierto a aprender, compartir ideas y conectar con personas interesadas en la tecnología.</p></div><div class="contact-details"><span class="contact-label">CORREO INSTITUCIONAL</span><a href="mailto:sanchezbraos3@autonoma.edu.pe">sanchezbraos3@autonoma.edu.pe <span>↗</span></a><span class="contact-label">ESTUDIANTE</span><strong>Ingeniería de Sistemas · I ciclo</strong></div></div>
+    </section>
+  </main>
+  <footer><a class="brand" href="#inicio"><span class="brand-mark">B<span>.</span></span><span>BRAYAN<span class="brand-muted">_DEV</span></span></a><span>DISEÑADO PARA APRENDER · 2026</span><a href="#inicio">VOLVER ARRIBA ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
